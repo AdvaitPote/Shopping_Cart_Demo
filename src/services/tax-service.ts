@@ -4,7 +4,7 @@ interface Cart {
 
 export function calculateTax(cart: Cart): number {
   // ❌ Null pointer if cart.items is null
-  if (cart.items!.length === 0) {
+  if (cart.items?.length === 0) {
     return 0;
   }
 
